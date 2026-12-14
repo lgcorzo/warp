@@ -30,3 +30,6 @@ warp-release/
 # own input in .rdma-pkg.
 .rdma-image/
 .rdma-pkg/
+.code-review-graph/
+graphify-out/
+*.log
