@@ -14,7 +14,7 @@ Maintained fork of [minio/warp](https://github.com/minio/warp). It applies secur
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, S3 benchmarking and stress-testing tool used in Dark Gravity performance gates to measure IOPS, latency, and throughput across storage tiers.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, S3 benchmarking and stress-testing tool used in Dark Gravity performance gates to measure IOPS, latency, and throughput across storage tiers.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
